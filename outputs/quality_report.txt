@@ -1,0 +1,10 @@
+
+===== QUALITY REPORT =====
+Total Documents: 117
+Unique Documents: 117
+Duplicate Entries: 0
+Empty Entries: 0
+PII (Email-like) Entries: 0
+------------------------------
+Corpus Integrity Score: 100.00/100
+==============================
