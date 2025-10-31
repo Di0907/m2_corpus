@@ -1,5 +1,5 @@
 # 🧠 M2 Corpus Project - Module 2 Assignment  
-**Author:** Yuxin Hu ([Di0907](https://github.com/Di0907))  
+**Author:** Di Han ([Di0907](https://github.com/Di0907))  
 **Environment:** Python 3.12.2 + Virtual Environment (.venv)  
 **Submission Date:** October 31, 2025  
 
